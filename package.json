@@ -1,0 +1,14 @@
+{
+  "name": "price-calculation-server",
+  "version": "1.0.0",
+  "description": "实时价格计算服务器",
+  "main": "serve.js",
+  "scripts": {
+    "start": "node serve.js",
+    "dev": "node serve.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  }
+}
